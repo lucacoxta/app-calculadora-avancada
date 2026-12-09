@@ -30,8 +30,8 @@ lib/
 Com o [Flutter](https://flutter.dev) instalado:
 
 ```bash
-git clone https://github.com/lucacoxta/App-calculadora_avan-ada.git
-cd App-calculadora_avan-ada
+git clone https://github.com/lucacoxta/app-calculadora-avancada.git
+cd app-calculadora-avancada
 flutter pub get
 flutter run
 ```
